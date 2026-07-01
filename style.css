@@ -1,0 +1,251 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    min-height:100dvh;
+    padding:30px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow-x:hidden;
+
+    background:
+    linear-gradient(
+    rgba(0,0,0,.15),
+    rgba(0,0,0,.35)),
+    url("background.webp");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    color:white;
+}
+
+.container{
+    width:100%;
+    max-width:520px;
+}
+
+.card,
+.socialCard{
+    backdrop-filter:blur(20px);
+    background:rgba(255,255,255,.10);
+    border:1px solid rgba(255,255,255,.15);
+}
+
+.card{
+    padding:25px;
+    border-radius:30px;
+}
+
+.profileHeader{
+    display:flex;
+    gap:15px;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.avatarWrapper{
+    position:relative;
+}
+
+.imageProtect{
+    position:absolute;
+    inset:0;
+}
+
+.profileAvatar{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+}
+
+input,textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+
+    border:none;
+    outline:none;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.08);
+    color:white;
+}
+
+input::placeholder,
+textarea::placeholder{
+    color:rgba(255,255,255,.65);
+}
+
+textarea{
+    min-height:110px;
+    resize:none;
+}
+
+#sendButton{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:18px;
+
+    background:rgba(255,255,255,.18);
+    color:white;
+}
+
+.socialContainer{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    margin-top:20px;
+}
+
+.socialCard{
+    display:flex;
+    gap:15px;
+    align-items:center;
+
+    padding:15px;
+
+    border-radius:20px;
+
+    text-decoration:none;
+    color:white;
+}
+
+.socialIcon{
+    width:52px;
+    height:52px;
+    border-radius:50%;
+}
+
+#musicButton{
+    position:fixed;
+
+    top:20px;
+    right:20px;
+
+    padding:10px 14px;
+
+    border:none;
+    border-radius:15px;
+
+    background:rgba(255,255,255,.18);
+
+    color:white;
+}
+
+#successPopup{
+    position:fixed;
+
+    left:50%;
+    top:-100px;
+
+    transform:translateX(-50%);
+
+    width:40px;
+    height:40px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.92);
+
+    overflow:hidden;
+
+    opacity:0;
+
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    transition:.55s;
+
+    z-index:9999;
+}
+
+#successPopup.show{
+    width:330px;
+    height:80px;
+
+    top:20px;
+
+    border-radius:28px;
+    padding:15px;
+
+    opacity:1;
+}
+
+#successPopup.hide{
+    width:40px;
+    height:40px;
+
+    border-radius:50%;
+
+    top:-120px;
+
+    opacity:0;
+}
+
+.popupAvatarSmall{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+}
+
+.popupName{
+    color:#111;
+    font-weight:700;
+}
+
+.popupText{
+    color:#666;
+    font-size:13px;
+}
+
+#songToast{
+    position:fixed;
+
+    left:50%;
+    bottom:-100px;
+
+    transform:translateX(-50%);
+
+    background:rgba(255,255,255,.18);
+
+    padding:12px 18px;
+
+    border-radius:18px;
+
+    backdrop-filter:blur(20px);
+
+    transition:.4s;
+
+    z-index:9999;
+}
+
+#songToast.show{
+    bottom:20px;
+}
+
+.copyright{
+    text-align:center;
+    color:rgba(255,255,255,.65);
+    font-size:11px;
+    margin-top:25px;
+}
+
+.profileAvatar,
+.popupAvatarSmall,
+.socialIcon{
+    user-select:none;
+    -webkit-user-drag:none;
+    pointer-events:none;
+}
